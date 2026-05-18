@@ -66,3 +66,4 @@ frontend/
 - Tüm erişim işlemleri kayıt altında (denetim trail'i)
 - E-posta yoluyla dosya paylaşım trafiğini sıfıra indirdi
 
+
